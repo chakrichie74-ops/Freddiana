@@ -1,1 +1,40 @@
-bonjour cest mon premier fichier
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Blog d'Articles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mon Journal Technologique</h1>
+        <p>Partage de réflexions et découvertes</p>
+    </header>
+
+    <main class="container">
+        <!-- Article 1 -->
+        <article class="card">
+            <div class="card-content">
+                <span class="category">Technologie</span>
+                <h2>L'avenir de l'IA en 2026</h2>
+                <p>Découvrez comment l'intelligence artificielle transforme notre quotidien de manière invisible mais profonde...</p>
+                <a href="#" class="btn">Lire la suite</a>
+            </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="card">
+            <div class="card-content">
+                <span class="category">Culture</span>
+                <h2>La littérature africaine moderne</h2>
+                <p>Analyse des nouveaux courants réalistes et de l'influence des grands auteurs classiques du continent.</p>
+                <a href="#" class="btn">Lire la suite</a>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
